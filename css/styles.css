@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    color: #22223e;
+}
+
+.encabezado-sitio {
+    background-color: #4a1a8c;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    height: 64px;
+    gap: 40px;
+}
+
+.logo-sitio h3 {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.navegacion-principal {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.navegacion-principal ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+.navegacion-principal a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.navegacion-principal a:hover {
+    opacity: 0.75;
+}
+
+.formulario-busqueda {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.formulario-busqueda input {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    width: 200px;
+    outline: none;
+}
+
+.formulario-busqueda button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #d4a017;
+}
+
+/* ── CONTENIDO ── */
+.contenido-principal {
+    padding: 60px 80px;
+}
+
+.seccion-destacada {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* ── TEXTO HERO ── */
+.texto-destacado {
+    max-width: 480px;
+}
+
+.texto-destacado h2 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.texto-destacado p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+.acciones-destacadas {
+    display: flex;
+    gap: 16px;
+}
+
+.acciones-destacadas button {
+    padding: 12px 24px;
+    background-color: #d4a017;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.acciones-destacadas button:hover {
+    filter: brightness(1.1);
+}
+
+/* ── FORMULARIO CITA ── */
+.formulario-cita {
+    background-color: #c8365a;
+    border-radius: 16px;
+    padding: 36px 32px;
+    width: 460px;
+    flex-shrink: 0;
+}
+
+.formulario-cita h3 {
+    color: #fff;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.formulario-cita input,
+.formulario-cita textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    outline: none;
+    font-family: sans-serif;
+}
+
+.formulario-cita textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+.fila-formulario {
+    display: flex;
+    gap: 12px;
+}
+
+.fila-formulario input {
+    flex: 1;
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 13px;
+    background-color: #e8b830;
+    color: #c8365a;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 800;
+    cursor: pointer;
+    margin-top: 4px;
+    font-family: sans-serif;
+}
+
+.btn-enviar:hover {
+    filter: brightness(1.08);
+}
+
+/* ── SERVICIOS ── */
+.seccion-servicios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 48px;
+    border-top: 1px solid #ddd;
+}
+
+.servicio-item {
+    background-color: #f4f4f6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 36px 20px;
+    gap: 14px;
+    border-right: 1px solid #ddd;
+}
+
+.servicio-item:last-child {
+    border-right: none;
+}
+
+.iconos {
+    width: 48px;
+    height: 48px;
+    color: #4a1a8c;
+}
+
+.servicio-item p {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+
+.pie-sitio {
+    background-color: #5e2aa0;
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
